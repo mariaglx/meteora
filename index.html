@@ -1,0 +1,512 @@
+<!doctype html>
+<html lang="pt-br">
+
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meteora</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+  <link rel="icon" href="img/favicon.png" type="image" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" />
+  <link rel="stylesheet" href="estilos.css">
+</head>
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-md navbar-dark bg-black">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">
+        <h1 class="m-0"><img class="d-block" src="img/logo-meteora.png" alt="Logo da Meteora"></h1>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Novidades</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Promoções</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="../serenatto-landing-page/">Serenatto</a>
+          </li>
+        </ul>
+        <form class="d-flex mt-2 " role="search">
+          <input class="form-control me-2 rounded-0" type="search" placeholder="Digite o produto"
+            aria-label="Pesquisar" />
+          <button class="btn btn-outline-light rounded-0" type="submit">
+            Buscar
+          </button>
+        </form>
+      </div>
+    </div>
+  </nav>
+
+  <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
+        aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+        aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+        aria-label="Slide 3"></button>
+    </div>
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img class="img-fluid d-md-none d-xl-none" src="img/Mobile/banner1-mobile.png"
+          alt="Modelo feminina vestindo blusa rosa, em fundo lilás.">
+        <img class="img-fluid d-none d-md-block d-xl-none" src="img/Tablet/banner1-tablet.png"
+          alt="Modelo feminina vestindo blusa rosa, em fundo lilás.">
+        <img class="img-fluid d-none d-md-none d-xl-block" src="img/Desktop/banner-desktop.png"
+          alt="Modelo feminina vestindo roupa preta, em fundo rosa.">
+      </div>
+      <div class="carousel-item position-relative">
+        <img class="img-fluid d-md-none d-xl-none" src="img/Mobile/banner2-mobile.png"
+          alt="Modelo feminina vestindo roupa preta, em fundo rosa.">
+        <img class="img-fluid d-none d-md-block d-xl-none" src="img/Tablet/banner2-tablet.png"
+          alt="Modelo feminina vestindo roupa preta, em fundo rosa.">
+        <img class="img-fluid d-none d-md-none d-xl-block" src="img/Desktop/banner2-desktop.png"
+          alt="Modelo feminina vestindo roupa preta, em fundo rosa.">
+        <div class="carousel-caption">
+          <h5 class="fs-1">COLEÇÃO ATEMPORAL </h5>
+          <p class="fs-4">Estilo e qualidade para durar.</p>
+        </div>
+      </div>
+      <div class="carousel-item position-relative">
+        <img class="img-fluid d-md-none d-xl-none" src="img/Mobile/banner3-mobile.png"
+          alt="Modelo masculino vestindo terno cinza, em fundo laranja">
+        <img class="img-fluid d-none d-md-block d-xl-none" src="img/Tablet/banner3-tablet.png"
+          alt="Modelo masculino vestindo terno cinza, em fundo laranja">
+        <img class="img-fluid d-none d-md-none d-xl-block" src="img/Desktop/banner3-desktop.png"
+          alt="Modelo masculino vestindo terno cinza, em fundo laranja">
+        <div class="carousel-caption">
+          <h5 class="fs-1">COLEÇÃO ATEMPORAL</h5>
+          <p class="fs-4">Alto impacto visual, baixo impacto ambiental.</p>
+        </div>
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Anterior</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Próximo</span>
+    </button>
+  </div>
+
+  <h2 class="text-center my-3 my-xl-5">Busque por categoria:</h2>
+
+  <div class="container row mx-auto g-4">
+    <div class="col-6 col-md-4 col-xxl-2">
+      <div class="card rounded-0 border-0">
+        <img class="img-fluid d-md-none d-xl-none" src="img/Mobile/categorias/categoria-camiseta.png"
+          alt="Categoria de camisetas">
+        <img class="img-fluid d-none d-md-block d-xl-none" src="img/Tablet/categorias/categoria-camiseta.png"
+          alt="Categoria de camisetas">
+        <img class="img-fluid d-none d-md-none d-xl-block" src="img/Desktop/categorias/categoria-camiseta.png"
+          alt="Categoria de camisetas">
+        <div class="card-header bg-black">
+          <p class="text-center m-0">
+            <a class="text-light" data-bs-toggle="collapse" href="#collapse_camisetas" role="button">Camisetas</a>
+          </p>
+        </div>
+        <div class="collapse" id="collapse_camisetas">
+          <div class="card card-body rounded-0">
+            <ul class="list-group text-center">
+              <li class="list-group-item">T-shirt</li>
+              <li class="list-group-item">Cropped</li>
+              <li class="list-group-item">Regata</li>
+              <li class="list-group-item">Oversized</li>
+              <li class="list-group-item">Polo</li>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-6 col-md-4 col-xxl-2">
+      <div class="card rounded-0 border-0">
+        <img class="img-fluid d-md-none d-xl-none" src="img/Mobile/categorias/categoria-bolsas.png"
+          alt="Categoria de Bolsas">
+        <img class="img-fluid d-none d-md-block d-xl-none" src="img/Tablet/categorias/categoria-bolsas.png"
+          alt="Categoria de Bolsas">
+        <img class="img-fluid d-none d-md-none d-xl-block" src="img/Desktop/categorias/categoria-bolsa.png"
+          alt="Categoria de Bolsas">
+        <div class="card-header bg-black">
+          <p class="text-center m-0">
+            <a class="text-light" data-bs-toggle="collapse" href="#collapse_bolsas" role="button">Bolsas</a>
+          </p>
+        </div>
+        <div class="collapse" id="collapse_bolsas">
+          <div class="card card-body rounded-0">
+            <ul class="list-group text-center">
+              <li class="list-group-item">Transversal</li>
+              <li class="list-group-item">Bolsa de mão</li>
+              <li class="list-group-item">Mochilas</li>
+              <li class="list-group-item">Pochetes</li>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-6 col-md-4 col-xxl-2">
+      <div class="card rounded-0 border-0">
+        <img class="img-fluid d-md-none d-xl-none" src="img/Mobile/categorias/categoria-calcados.png"
+          alt="Categoria de Calçados">
+        <img class="img-fluid d-none d-md-block d-xl-none" src="img/Tablet/categorias/categoria-calcados.png"
+          alt="Categoria de Calçados">
+        <img class="img-fluid d-none d-md-none d-xl-block" src="img/Desktop/categorias/categoria-calcados.png"
+          alt="Categoria de Calçados">
+        <div class="card-header bg-black">
+          <p class="text-center m-0">
+            <a class="text-light" data-bs-toggle="collapse" href="#collapse_calcados" role="button">Calçados</a>
+          </p>
+        </div>
+        <div class="collapse" id="collapse_calcados">
+          <div class="card card-body rounded-0">
+            <ul class="list-group text-center">
+              <li class="list-group-item">Tênis</li>
+              <li class="list-group-item">Botas</li>
+              <li class="list-group-item">Sapatilhas</li>
+              <li class="list-group-item">Pochetes</li>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-6 col-md-4 col-xxl-2">
+      <div class="card rounded-0 border-0">
+        <img class="img-fluid d-md-none d-xl-none" src="img/Mobile/categorias/categoria-calcas.png"
+          alt="Categoria de Calças">
+        <img class="img-fluid d-none d-md-block d-xl-none" src="img/Tablet/categorias/categoria-calcas.png"
+          alt="Categoria de Calças">
+        <img class="img-fluid d-none d-md-none d-xl-block" src="img/Desktop/categorias/categoria-calcas.png"
+          alt="Categoria de Calças">
+        <div class="card-header bg-black">
+          <p class="text-center m-0">
+            <a class="text-light" data-bs-toggle="collapse" href="#collapse_calcas" role="button">Calças</a>
+          </p>
+        </div>
+        <div class="collapse" id="collapse_calcas">
+          <div class="card card-body rounded-0">
+            <ul class="list-group text-center">
+              <li class="list-group-item">Skinny</li>
+              <li class="list-group-item">Reta</li>
+              <li class="list-group-item">Wide leg</li>
+              <li class="list-group-item">Flare</li>
+              <li class="list-group-item">Mom jeans</li>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-6 col-md-4 col-xxl-2">
+      <div class="card rounded-0 border-0">
+        <img class="img-fluid d-md-none d-xl-none" src="img/Mobile/categorias/categoria-casacos.png"
+          alt="Categoria de Casacos">
+        <img class="img-fluid d-none d-md-block d-xl-none" src="img/Tablet/categorias/categoria-casacos.png"
+          alt="Categoria de Casacos">
+        <img class="img-fluid d-none d-md-none d-xl-block" src="img/Desktop/categorias/categoria-casacos.png"
+          alt="Categoria de Casacos">
+        <div class="card-header bg-black">
+          <p class="text-center m-0">
+            <a class="text-light" data-bs-toggle="collapse" href="#collapse_casacos" role="button">Casacos</a>
+          </p>
+        </div>
+        <div class="collapse" id="collapse_casacos">
+          <div class="card card-body rounded-0">
+            <ul class="list-group text-center">
+              <li class="list-group-item">Jaquetas</li>
+              <li class="list-group-item">Sobretudo</li>
+              <li class="list-group-item">Puffer</li>
+              <li class="list-group-item">Corta-vento</li>
+              <li class="list-group-item">Casaco de lã</li>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-6 col-md-4 col-xxl-2">
+      <div class="card rounded-0 border-0">
+        <img class="img-fluid d-md-none d-xl-none" src="img/Mobile/categorias/categoria-oculos.png"
+          alt="Categoria de Óculos">
+        <img class="img-fluid d-none d-md-block d-xl-none" src="img/Tablet/categorias/categoria-oculos.png"
+          alt="Categoria de Óculos">
+        <img class="img-fluid d-none d-md-none d-xl-block" src="img/Desktop/categorias/categoria-oculos.png"
+          alt="Categoria de Óculos">
+        <div class="card-header bg-black">
+          <p class="text-center m-0">
+            <a class="text-light" data-bs-toggle="collapse" href="#collapse_acessorios" role="button">Acessórios</a>
+          </p>
+        </div>
+        <div class="collapse" id="collapse_acessorios">
+          <div class="card card-body rounded-0">
+            <ul class="list-group text-center">
+              <li class="list-group-item">Óculos</li>
+              <li class="list-group-item">Cintos</li>
+              <li class="list-group-item">Joias e semijoias</li>
+              <li class="list-group-item">Bonés</li>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <h2 class="container text-center my-3 my-xl-5">Produtos que estão bombando!</h2>
+
+  <div class="container row mx-auto g-4">
+    <div class="col-md-6 col-xxl-4">
+      <div class="card rounded-0">
+        <img class="img-fluid d-md-none d-xl-none" src="img/Mobile/produtos/camiseta.png"
+          alt="Modelo masculo vestindo touca preta, blusa marrom e calça jeans, com uma parede cinza de fundo.">
+        <img class="img-fluid d-none d-md-block d-xl-none" src="img/Tablet/produtos/camiseta.png"
+          alt="Modelo masculo vestindo touca preta, blusa marrom e calça jeans, com uma parede cinza de fundo.">
+        <img class="img-fluid d-none d-md-none d-xl-block" src="img/Desktop/produtos/camiseta.png"
+          alt="Modelo masculo vestindo touca preta, blusa marrom e calça jeans, com uma parede cinza de fundo.">
+        <div class="card-body">
+          <h5 class="card-title fw-bold">Camiseta Conforto</h5>
+          <p class="card-text">
+            Multicores e tamanhos. Tecido de algodão 100%, fresquinho para o verão.
+          </p>
+          <p class="fw-bold">R$ 70,00</p>
+          <button type="button" class="btn botao-roxo btn-primary border-0 rounded-0" data-bs-toggle="modal"
+            data-bs-target="#modal_detalhes">Ver mais</button>
+        </div>
+      </div>
+      <div class="modal" tabindex=-1 id="modal_detalhes">
+        <div class="modal-dialog modal-fullscreen-md-down modal-lg">
+          <div class="modal-content rounded-0 border-0">
+            <div class="modal-header bg-black text-white rounded-0">
+              <i class="fs-2 px-3 bi bi-check-circle verde-neon"></i>
+              <h5 class="modal-title fs-6">Confira detalhes sobre o produto</h5>
+              <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body p-0">
+              <div class="container-fluid p-4">
+                <div class="row g-2">
+                  <div class="col-md-5 p-0">
+                    <img class="img-fluid w-100 object-fit-cover" src="img/Mobile/produtos/camiseta.png"
+                      alt="Modelo masculo vestindo touca preta, blusa marrom e calça jeans, com uma parede cinza de fundo.">
+                  </div>
+                  <div class="col-md-7 p-lg-3">
+                    <h2 class="fw-bold fs-4 m-0">Camiseta Conforto</h2>
+                    <p class="text-secondary small">Multicores e tamanhos. Tecido de algodão 100%, fresquinho para o
+                      verão.</p>
+                    <hr>
+                    <h3 class="fs-4">R$ 70,00</h3>
+                    <p class="fw-bold">Cores:</p>
+                    <div class="form-check form-check-inline">
+                      <input class=form-check-input type="radio" name="cores" id="opcao1" value="option1"><label
+                        class="form-check-label" for="opcao1">Azul</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                      <input class=form-check-input type="radio" name="cores" id="opcao2" value="option2"><label
+                        class="form-check-label" for="opcao2">Amarelo</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                      <input class=form-check-input type="radio" name="cores" id="opcao3" value="option2"><label
+                        class="form-check-label" for="opcao3">Preto</label>
+                    </div>
+                    <p class="fw-bold">Tamanhos:</p>
+                    <div class="form-check form-check-inline">
+                      <input class="form-check-input" type="radio" name="tamanhos" id="tamanho_p" value="option1"><label
+                        class="form-check-label" for="tamanho_p">P</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                      <input class="form-check-input" type="radio" name="tamanhos" id="tamanho_m" value="option2"><label
+                        class="form-check-label" for="tamanho_m">M</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                      <input class="form-check-input" type="radio" name="tamanhos" id="tamanho_g" value="option2"><label
+                        class="form-check-label" for="tamanho_g">G</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                      <input class="form-check-input" type="radio" name="tamanhos" id="tamanho_gg"
+                        value="option2"><label class="form-check-label" for="tamanho_gg">GG</label>
+                    </div>
+                    <p>
+                      <button class="btn botao-roxo btn-primary border-0 rounded-0 mt-4">Adicionar à sacola</button>
+                    </p>
+                  </div>
+                </div>
+
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+    <div class="col-md-6 col-xxl-4">
+      <div class="card rounded-0">
+        <img class="img-fluid d-md-none d-xl-none" src="img/Mobile/produtos/calca.png"
+          alt="Modelo feminina vestindo blusa marrom, calça bege, par de sapatos altos na cor branca, cordão e pulseira, em um ambiente aberto com chão de terra e matos secos.">
+        <img class="img-fluid d-none d-md-block d-xl-none" src="img/Tablet/produtos/calca.png"
+          alt="Modelo feminina vestindo blusa marrom, calça bege, par de sapatos altos na cor branca, cordão e pulseira, em um ambiente aberto com chão de terra e matos secos.">
+        <img class="img-fluid d-none d-md-none d-xl-block" src="img/Desktop/produtos/calca.png"
+          alt="Modelo feminina vestindo blusa marrom, calça bege, par de sapatos altos na cor branca, cordão e pulseira, em um ambiente aberto com chão de terra e matos secos.">
+        <div class="card-body">
+          <h5 class="card-title fw-bold">Calça Alfaiataria</h5>
+          <p class="card-text">
+            Modelo Wide Leg alfaiaria em linho. Uma peça leve e atual para a vida toda!
+          </p>
+          <p class="fw-bold">
+            </pclass>R$ 180,00</p>
+          <button type="button" class="btn botao-roxo btn-primary border-0 rounded-0" data-bs-toggle="modal"
+            data-bs-target="#modal_detalhes">Ver mais</button>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-6 col-xxl-4">
+      <div class="card rounded-0">
+        <img class="img-fluid d-md-none d-xl-none" src="img/Mobile/produtos/tenis.png"
+          alt="Foco nos pés de modelo usando par de tênis e meia na cor branca, e calça na cor preta, pisando em uma poça de água.">
+        <img class="img-fluid d-none d-md-block d-xl-none" src="img/Tablet/produtos/tenis.png"
+          alt="Foco nos pés de modelo usando par de tênis e meia na cor branca, e calça na cor preta, pisando em uma poça de água.">
+        <img class="img-fluid d-none d-md-none d-xl-block" src="img/Desktop/produtos/tenis.png"
+          alt="Foco nos pés de modelo usando par de tênis e meia na cor branca, e calça na cor preta, pisando em uma poça de água.">
+        <div class="card-body">
+          <h5 class="card-title fw-bold">Tênis Chunky</h5>
+          <p class="card-text">
+            Snicker casual com solado mais alto e modelagem robusta. Modelo unissex.
+          </p>
+          <p class="fw-bold">R$ 250,00</p>
+          <button type="button" class="btn botao-roxo btn-primary border-0 rounded-0" data-bs-toggle="modal"
+            data-bs-target="#modal_detalhes">Ver mais</button>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-6 col-xxl-4">
+      <div class="card rounded-0">
+        <img class="img-fluid d-md-none d-xl-none" src="img/Mobile/produtos/jaqueta-jeans.png"
+          alt="Modelo masculino vestindo toca e calça na cor preta, jaqueta jeans azul, blusa branca e cordão dourado, em um fundo branco.">
+        <img class="img-fluid d-none d-md-block d-xl-none" src="img/Tablet/produtos/jaqueta-jeans.png"
+          alt="Modelo masculino vestindo toca e calça na cor preta, jaqueta jeans azul, blusa branca e cordão dourado, em um fundo branco.">
+        <img class="img-fluid d-none d-md-none d-xl-block" src="img/Desktop/produtos/jaqueta-jeans.png"
+          alt="Modelo masculino vestindo toca e calça na cor preta, jaqueta jeans azul, blusa branca e cordão dourado, em um fundo branco.">
+        <div class="card-body">
+          <h5 class="card-title fw-bold">Jaqueta Jeans</h5>
+          <p class="card-text">
+            Modelo unissex oversized com gola de camurça. Atemporal e autêntica!
+          </p>
+          <p class="fw-bold">R$ 150,00</p>
+          <button type="button" class="btn botao-roxo btn-primary border-0 rounded-0" data-bs-toggle="modal"
+            data-bs-target="#modal_detalhes">Ver mais</button>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-6 col-xxl-4">
+      <div class="card rounded-0">
+        <img class="img-fluid d-md-none d-xl-none" src="img/Mobile/produtos/oculos.png"
+          alt="Modelo masculino com blusa branca e um par de óculos de lentes transparentes arredondadas, utilizando um notebook, com um cachorro poodle branco no seu colo, e em um fundo branco.">
+        <img class="img-fluid d-none d-md-block d-xl-none" src="img/Tablet/produtos/oculos.png"
+          alt="Modelo masculino com blusa branca e um par de óculos de lentes transparentes arredondadas, utilizando um notebook, com um cachorro poodle branco no seu colo, e em um fundo branco.">
+        <img class="img-fluid d-none d-md-none d-xl-block" src="img/Desktop/produtos/oculos.png"
+          alt="Modelo masculino com blusa branca e um par de óculos de lentes transparentes arredondadas, utilizando um notebook, com um cachorro poodle branco no seu colo, e em um fundo branco.">
+        <div class="card-body">
+          <h5 class="card-title fw-bold">Óculos Redondo</h5>
+          <p class="card-text">
+            Armação metálica em grafite com lentes arredondadas. Para usar sem medo de errar!
+          </p>
+          <p class="fw-bold">R$ 120,00</p>
+          <button type="button" class="btn botao-roxo btn-primary border-0 rounded-0" data-bs-toggle="modal"
+            data-bs-target="#modal_detalhes">Ver mais</button>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-6 col-xxl-4">
+      <div class="card rounded-0 mb-4">
+        <img class="img-fluid d-md-none d-xl-none" src="img/Mobile/produtos/bolsa.png"
+          alt="Cintura, pernas e pés de modelo feminina vestindo sobretudo de cor predominante bege com detalhes em tom vermelho e escuro, com calça e par de sapatos na cor preta, segurando bolsa na cor bege, com fundo de prédio.">
+        <img class="img-fluid d-none d-md-block d-xl-none" src="img/Tablet/produtos/bolsa.png"
+          alt="Cintura, pernas e pés de modelo feminina vestindo sobretudo de cor predominante bege com detalhes em tom vermelho e escuro, com calça e par de sapatos na cor preta, segurando bolsa na cor bege, com fundo de prédio.">
+        <img class="img-fluid d-none d-md-none d-xl-block" src="img/Desktop/produtos/bolsa.png"
+          alt="Cintura, pernas e pés de modelo feminina vestindo sobretudo de cor predominante bege com detalhes em tom vermelho e escuro, com calça e par de sapatos na cor preta, segurando bolsa na cor bege, com fundo de prédio.">
+        <div class="card-body">
+          <h5 class="card-title fw-bold">Bolsa Courino</h5>
+          <p class="card-text">
+            Bolsa caramelo em couro sintéctico de alta duração. Ideal para acompanhar você por uma vida!
+          </p>
+          <p class="fw-bold">R$ 120,00</p>
+          <button type="button" class="btn botao-roxo btn-primary border-0 rounded-0" data-bs-toggle="modal"
+            data-bs-target="#modal_detalhes">Ver mais</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section class="pb-4 bg-black">
+    <h2 class="text-center p-4 text-light">Conheça todas as nossas facilidades</h2>
+    <div class="d-flex flex-column flex-lg-row align-items-center justify-content-center gap-3 px-3">
+      <div class="divs-facilidades d-flex">
+        <div><i class="bi bi-x-diamond fs-1 verde-neon"></i></div>
+        <div>
+          <div class="ms-3 mb-1 verde-neon">PAGUE PELO PIX</div>
+          <div class="texto-menor text-light ms-3">
+            Ganhe 5% OFF em pagamento via pix
+          </div>
+        </div>
+      </div>
+
+      <div class="divs-facilidades d-flex">
+        <div><i class="verde-neon bi bi-arrow-repeat fs-1"></i></div>
+        <div>
+          <div class="ms-3 mb-1 verde-neon">TROCA GRÁTIS</div>
+          <div class="texto-menor text-light ms-3">
+            Fique livre para trocar em até 30 dias.
+          </div>
+        </div>
+      </div>
+
+      <div class="divs-facilidades d-flex">
+        <div><i class="bi bi-flower1 fs-1 verde-neon"></i></div>
+        <div>
+          <div class="ms-3 mb-1 verde-neon">SUSTENTABILIDADE</div>
+          <div class="texto-menor text-light ms-3">
+            Moda sustentável, que respeita o meio ambiente.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <form class="border border-secondary mx-3 my-3 mx-xl-5 my-xl-5 p-3 px-3 px-xl-5 text-center rounded-0">
+    <h5>
+      Quer receber nossas novidades, promoções exclusivas e 10% OFF na
+      primeira compra? Cadastre-se!
+    </h5>
+    <div class="input-group my-3">
+      <input type="email" class="form-control border-secondary rounded-0" placeholder="Digite seu e-mail"
+        aria-label="Digite seu e-mail" />
+      <button type="button" class="btn botao-roxo btn-primary text-light border-secondary" data-bs-toggle="modal"
+        data-bs-target="#modal_email">Enviar</button>
+      <div class="modal" tabindex="-1" id="modal_email">
+        <div class="modal-dialog modal-lg">
+          <div class="modal-content rounded-0 border-0 ">
+            <div class="modal-header rounded-0 bg-black">
+              <i class="me-2 fs-4 bi bi-check-circle verde-neon"></i>
+              <h5 class="text-light m-0 px-2 text-start">E-mail cadastrado com sucesso!</h5>
+              <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body rounded-0 mb-2">
+              <p class="m-0 text-start">Em breve você receberá novidades exclusivas da Meteora.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </form>
+
+  <footer class="text-center bg-black text-light px-2">
+    <p class="m-0 py-3">2026 <i class="bi bi-c-circle"></i> Desenvolvido por Maria | Projeto para fins de treinamento
+    </p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>

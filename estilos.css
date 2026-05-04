@@ -1,0 +1,25 @@
+.texto-menor {
+    font-size: 13px;
+}
+
+.divs-facilidades {
+    width: 325px;
+}
+
+.verde-neon {
+    color: #DAFF01;
+}
+
+.botao-roxo {
+    background-color: #9353FF;
+}
+
+@media(max-width: 767px){
+    .posicao{
+        top:65%;
+    }
+}
+
+.border-2 {
+    color: black;
+}
