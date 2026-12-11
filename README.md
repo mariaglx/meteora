@@ -2,7 +2,7 @@
 
 Landing page de uma loja de roupas fictícia, responsiva do celular ao desktop, construída com os componentes do Bootstrap 5.
 
-> Projeto desenvolvido durante os cursos de Bootstrap da Alura.
+> Projeto desenvolvido em maio de 2026, durante os cursos de Bootstrap da Alura.
 
 **Veja funcionando:** https://mariaglx.github.io/meteora/
 
